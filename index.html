@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DBL Story Bot — bot autonome pour Dragon Ball Legends</title>
+<meta name="description" content="DBL Story Bot enchaîne le mode Histoire (839 combats) et l'œuvre originale (5 histoires, 101 stages) de Dragon Ball Legends. Équipes automatiques, 9 langues, 100 % local sur Windows.">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="DBL Story Bot">
+<meta property="og:title" content="DBL Story Bot — Dragon Ball Legends">
+<meta property="og:description" content="Le mode Histoire et l'œuvre originale de Dragon Ball Legends en pilote automatique. Portable, local, sans compte.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/apercu.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="DBL Story Bot — accueil">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path transform="translate(-8.47 -6.75) scale(.7647)" d="M32 13l5.2 11.6L49 26l-8.6 8.1 2.2 12.4L32 40.6 21.4 46.5 23.6 34.1 15 26l11.8-1.4z" fill="currentColor"/></svg></span>
+      <span class="brand-txt"><span class="brand-word">DBL Story Bot</span><span class="brand-sub">loadout studio</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <div class="dd" id="dd">
+        <button class="dd-btn" id="dd-btn" type="button" aria-expanded="false" aria-controls="dd-menu">
+          Jeux
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="dd-menu" id="dd-menu" role="menu" aria-labelledby="dd-btn">
+          <a class="dd-item" href="#top" role="menuitem" aria-current="true">
+            <span><b>Dragon Ball Legends</b><small>Story Bot — ce site</small></span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+          </a>
+          <span class="dd-item is-soon" role="menuitem" aria-disabled="true">
+            <span><b>Autres jeux</b><small>Bientôt</small></span>
+          </span>
+        </div>
+      </div>
+      <a href="#installation">Installation</a>
+      <a href="#faq">Questions</a>
+      <a class="nav-mob-cta" href="download/dbl-story-bot-portable.zip" download>Télécharger le bot</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-lime btn-sm hdr-btn" href="download/dbl-story-bot-portable.zip" download>
+        <span>Télécharger</span>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></svg>
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero wrap" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Bot local pour Dragon Ball Legends</p>
+      <h1>Le mode Histoire et l'œuvre originale en <em>pilote automatique.</em></h1>
+      <p class="lead">DBL Story Bot enchaîne les combats de Dragon Ball Legends à ta place : cinématiques, popups, tutoriels, équipes. Il lit l'écran et s'arrête proprement quand l'énergie manque.</p>
+      <div class="hero-cta">
+        <a class="btn btn-lime btn-lg" href="download/dbl-story-bot-portable.zip" download>
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></svg>
+          Télécharger la version portable
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#installation">Voir l'installation</a>
+      </div>
+      <p class="meta-line"><span id="file-size">≈ 38,7 Mo</span> · ZIP portable · Windows 10/11 · aucune installation</p>
+    </div>
+    <figure class="hero-shot">
+      <div class="shot-bar"><span class="shot-title">Interface — onglet Jouer</span></div>
+      <img src="assets/apercu.png" alt="Interface de DBL Story Bot : mode histoire, mode œuvre originale, mode ciblé, démo et journal en direct." width="1418" height="942">
+    </figure>
+  </section>
+
+  <!-- CHIFFRES -->
+  <section class="wrap">
+    <dl class="stats">
+      <div><dt>Combats couverts</dt><dd class="num">940</dd><dd class="sub">839 histoire · 101 œuvre originale</dd></div>
+      <div><dt>Étoiles suivies</dt><dd class="num">6 576</dd><dd class="sub">histoire et événements</dd></div>
+      <div><dt>Histoires événement</dt><dd class="num">5</dd><dd class="sub">Raditz, Nappa, Vegeta, Ginyu, Freezer</dd></div>
+      <div><dt>Langues reconnues</dt><dd class="num">9</dd><dd class="sub">FR, EN, ES, DE, IT, PT, JA, KO, ZH</dd></div>
+    </dl>
+  </section>
+
+  <!-- INSTALLATION -->
+  <section id="installation" class="section wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Installation</p>
+      <h2>Prêt à jouer <em>en 3 étapes.</em></h2>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <span class="n">01</span>
+        <h3>Télécharge et dézippe</h3>
+        <p>Décompresse <code>dbl-story-bot-portable.zip</code> dans le dossier de ton choix, par exemple dans Documents.</p>
+      </li>
+      <li class="step">
+        <span class="n">02</span>
+        <h3>Ouvre Interface.bat</h3>
+        <p>L'interface s'ouvre dans ton navigateur. Une fenêtre noire reste ouverte : c'est le moteur, laisse-la tourner.</p>
+      </li>
+      <li class="step">
+        <span class="n">03</span>
+        <h3>Détecte, calibre, démarre</h3>
+        <p>Ouvre Dragon Ball Legends dans Google Play Games (PC) ou un émulateur, puis lance le mode Histoire ou Œuvre originale.</p>
+      </li>
+    </ol>
+    <p class="steps-note">Il faut Windows 10 ou 11 et le jeu ouvert. Sans calibration, le bot lit les boutons à l'écran et utilise des positions par défaut.</p>
+  </section>
+
+  <!-- TELECHARGER -->
+  <section id="telecharger" class="section wrap">
+    <div class="dl-card">
+      <div class="dl-copy">
+        <p class="eyebrow">Téléchargement</p>
+        <h2>DBL Story Bot — <em>version portable.</em></h2>
+        <p>Dézippe le dossier, ouvre <code>Interface.bat</code>, et c'est parti. Le runtime, la base des 940 combats et l'interface sont inclus.</p>
+      </div>
+      <div class="dl-side">
+        <a class="btn btn-lime btn-lg" href="download/dbl-story-bot-portable.zip" download>
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></svg>
+          Télécharger le ZIP
+        </a>
+        <p class="meta-line"><code>dbl-story-bot-portable.zip</code> · <span id="file-size-2">≈ 38,7 Mo</span> · Windows</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTIONS -->
+  <section id="faq" class="section wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Questions</p>
+      <h2>Questions <em>fréquentes.</em></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Le bot est-il officiel ?</summary>
+        <p>Non. C'est un projet de fan sans lien avec Bandai Namco, Crunchyroll ou Google. Dragon Ball Legends reste la propriété de ses ayants droit. Utilise-le à tes risques : un bot peut aller à l'encontre des conditions d'utilisation du jeu.</p>
+      </details>
+      <details>
+        <summary>Le bot dépense-t-il des Chrono Cristaux ?</summary>
+        <p>Jamais. Il refuse automatiquement les popups d'achat, d'invocation et de recharge, et s'arrête si l'énergie manque (option activée par défaut).</p>
+      </details>
+      <details>
+        <summary>Google Play Games (PC) n'est pas détecté, que faire ?</summary>
+        <p>Vérifie que le jeu est bien lancé et que le titre de la fenêtre contient « Dragon Ball Legends » ou « Google Play Games ». Active l'option ADB dans les paramètres de Google Play Games, puis relance Détecter. En dernier recours, choisis le transport « Fenêtre Windows » dans Options.</p>
+      </details>
+      <details>
+        <summary>La calibration est-elle obligatoire ?</summary>
+        <p>Non : sans calibration, le bot lit les boutons à l'écran et utilise des positions par défaut. Mais calibrer (Configuration → Calibration) rend les clics plus fiables, surtout pour la composition automatique de l'équipe.</p>
+      </details>
+      <details>
+        <summary>Comment fonctionne le mode œuvre originale ?</summary>
+        <p>Le bot ouvre Événements → Histoire de l'œuvre originale, choisit l'histoire et la difficulté du prochain stage à compléter (Normal, Hard, Hell), puis enchaîne les combats avec les 14 personnages du roster événement. Il revient seul à la page de l'événement après chaque victoire.</p>
+      </details>
+    </div>
+
+    <div class="more">
+      <details>
+        <summary>Ce que le bot fait, en détail</summary>
+        <ul class="facts">
+          <li><b>Équipes automatiques</b> : le bot lit les défis du combat et compose la meilleure équipe, avec 9 personnages déblocables dans l'histoire et 14 dans l'œuvre originale. Partenaires prêtés, limites de personnages et attributs imposés sont gérés.</li>
+          <li><b>Pensé pour Google Play Games (PC)</b> : détection de la fenêtre du jeu et connexion automatique à l'ADB local (127.0.0.1:6520). Sans ADB, le bot pilote simplement la fenêtre Windows.</li>
+          <li><b>Toutes les langues du jeu</b> : français, anglais, espagnol, allemand, italien, portugais, japonais, coréen et chinois. Les boutons et les consignes sont reconnus par mots-clés.</li>
+          <li><b>100 % autonome</b> : rien à installer, aucune connexion Internet, aucune donnée envoyée. Le dossier contient un runtime Bun et des scripts PowerShell lisibles dans <code>moteur/scripts/</code>.</li>
+          <li><b>Suivi des étoiles et des défis</b> : les 6 576 étoiles, combat par combat, avec l'équipe choisie. Un défi impossible avec le roster est signalé ; un profil manuel peut être créé pour ce combat.</li>
+          <li><b>Export en un clic</b> : copie le dossier portable dans Documents ou crée l'archive ZIP pour partager ou archiver. Tes réglages et ta progression sont conservés.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Configuration requise</summary>
+        <dl class="req">
+          <div><dt>Système</dt><dd>Windows 10 / 11 (64 bits)</dd></div>
+          <div><dt>Jeu</dt><dd>Google Play Games (PC) ou émulateur Android</dd></div>
+          <div><dt>Espace disque</dt><dd>≈ 120 Mo une fois dézippé</dd></div>
+          <div><dt>Connexion</dt><dd>Inutile après le téléchargement</dd></div>
+        </dl>
+      </details>
+      <details>
+        <summary>Depuis un téléphone ou une tablette</summary>
+        <p>Le bot se lance sur un PC Windows 10/11. Depuis un téléphone, ajoute ce site à ton écran d'accueil et envoie le lien vers ton PC.</p>
+        <div class="more-actions">
+          <button class="btn btn-ghost" id="share-btn" type="button">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+            <span>Partager le lien</span>
+          </button>
+          <button class="btn btn-ghost" id="install-btn" type="button" hidden>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+            <span>Installer sur cet appareil</span>
+          </button>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <a class="brand" href="#top" aria-label="DBL Story Bot — accueil">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path transform="translate(-8.47 -6.75) scale(.7647)" d="M32 13l5.2 11.6L49 26l-8.6 8.1 2.2 12.4L32 40.6 21.4 46.5 23.6 34.1 15 26l11.8-1.4z" fill="currentColor"/></svg></span>
+        <span class="brand-txt"><span class="brand-word">DBL Story Bot</span><span class="brand-sub">loadout studio</span></span>
+      </a>
+      <nav class="ftr-links" aria-label="Liens de pied de page">
+        <a href="#installation">Installation</a>
+        <a href="#faq">Questions</a>
+        <a href="#telecharger">Télécharger</a>
+      </nav>
+    </div>
+    <p class="disc">Projet de fan non officiel, sans lien avec Bandai Namco Entertainment, Crunchyroll ou Google. Dragon Ball Legends et ses personnages appartiennent à leurs propriétaires respectifs. Le bot ne dépense jamais de Chrono Cristaux.</p>
+    <p class="copy">© <span id="year">2026</span> DBL Story Bot · sans affiliation · méthode de design : unslop de Damir Sokolovsky (<a href="https://x.com/heydamir" rel="noopener noreferrer">@heydamir</a>), CC BY 4.0</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
