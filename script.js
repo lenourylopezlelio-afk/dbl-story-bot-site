@@ -128,16 +128,18 @@
   }
 
   // Installer le site comme application quand le navigateur le propose
-  var installBtn = document.getElementById("install-btn");
+  // (bouton du haut de page « Installer l'application » + bouton du menu Questions)
+  var installBtns = [document.getElementById("install-btn-hero"), document.getElementById("install-btn")].filter(Boolean);
   var deferredPrompt = null;
+  function showInstall() { installBtns.forEach(function (b) { b.hidden = false; }); }
+  function hideInstall() { installBtns.forEach(function (b) { b.hidden = true; }); }
   window.addEventListener("beforeinstallprompt", function (e) {
     e.preventDefault();
     deferredPrompt = e;
-    if (installBtn) installBtn.hidden = false;
+    showInstall();
   });
-  function hideInstall() { if (installBtn) installBtn.hidden = true; }
-  if (installBtn) {
-    installBtn.addEventListener("click", function () {
+  installBtns.forEach(function (b) {
+    b.addEventListener("click", function () {
       if (!deferredPrompt) { hideInstall(); return; }
       var p = deferredPrompt;
       deferredPrompt = null;
@@ -148,7 +150,7 @@
         else hideInstall();
       } catch (e) { hideInstall(); }
     });
-  }
+  });
   window.addEventListener("appinstalled", function () {
     hideInstall();
     toast("Site ajouté à tes appareils.");

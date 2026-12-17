@@ -8,6 +8,9 @@
 @font-face{font-family:"Inter";src:url("assets/fonts/inter-var.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url("assets/fonts/jetbrains-mono-var.woff2") format("woff2");font-weight:100 800;font-style:normal;font-display:swap}
 
+/* L'attribut hidden doit gagner contre .btn{display:inline-flex} (boutons d'installation masqués tant que le navigateur ne propose rien). */
+[hidden]{display:none!important}
+
 :root{
   --bg:#0B0B0C;
   --surface:#131813;
